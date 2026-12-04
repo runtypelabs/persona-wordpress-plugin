@@ -9,10 +9,11 @@ Before any AI is connected, the plugin's built-in **demo mode** takes over for a
 ### Run it from this repo
 
 ```bash
+npm ci
 npm run playground
 ```
 
-That mounts the current working tree into Playground and applies `playground/local.json`. Open the URL the CLI prints (typically `http://127.0.0.1:9400/`).
+Use the installed CLI rather than `npx @wp-playground/cli@latest`: the install patches its bundled Git reader to use the fixed dependency. The command mounts the current working tree into Playground and applies `playground/local.json`. Open the URL the CLI prints (typically `http://127.0.0.1:9400/`).
 
 ### Share a browser URL
 

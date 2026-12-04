@@ -9,11 +9,13 @@
 		"env:stop": "wp-env stop",
 		"env:clean": "wp-env clean all",
 		"env:destroy": "wp-env destroy",
-		"playground": "npx --yes @wp-playground/cli@latest server --blueprint=./playground/local.json --blueprint-may-read-adjacent-files --mount=.:/wordpress/wp-content/plugins/persona-assistant",
-		"postinstall": "node tools/patch-wp-env.js"
+		"playground": "wp-playground-cli server --blueprint=./playground/local.json --blueprint-may-read-adjacent-files --mount=.:/wordpress/wp-content/plugins/persona-assistant",
+		"postinstall": "node tools/patch-wp-env.js && node tools/patch-playground-git.js",
+		"test:playground-git": "node --test tools/test-playground-git.mjs"
 	},
 	"devDependencies": {
-		"@wordpress/env": "^11.17.0"
+		"@wordpress/env": "^11.17.0",
+		"@wp-playground/cli": "3.1.58"
 	},
 	"overrides": {
 		"adm-zip": "^0.6.1",
