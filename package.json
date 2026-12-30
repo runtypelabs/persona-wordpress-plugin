@@ -15,7 +15,7 @@
 	},
 	"devDependencies": {
 		"@wordpress/env": "^11.17.0",
-		"@wp-playground/cli": "3.1.58"
+		"@wp-playground/cli": "3.1.73"
 	},
 	"overrides": {
 		"adm-zip": "^0.6.1",
